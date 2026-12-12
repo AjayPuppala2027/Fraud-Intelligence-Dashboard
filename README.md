@@ -1,4 +1,4 @@
-# Fraud Intelligence Dashboard
+# Fraud Intelligence & Risk Monitoring Dashboard
 
 ## Project Overview
 
