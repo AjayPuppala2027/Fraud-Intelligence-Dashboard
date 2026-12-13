@@ -2,13 +2,13 @@
 
 ## Device Trust Score Is a Strong Risk Indicator
 
-Fraudulent transactions have an average device trust score of 44.5, compared with 62.0 for non-fraudulent transactions.
+Fraudulent transactions recorded an average device trust score of 37.87 compared with 62.17 for legitimate transactions.
 
 ## Business Impact
-Lower device trust scores appear to be associated with a greater risk of fraudulent activity.
+Low device trust scores appear to be strongly associated with fraud risk.
 
 ## Recommendation
-Consider applying additional monitoring, verification checks, or fraud controls to transactions originating from devices with lower trust scores.
+Introduce additional monitoring and verification checks for transactions originating from lower-trust devices.
 
 ## Fraud Occurs Across Multiple Merchant Categories
 Fraud cases were observed across all merchant categories.
