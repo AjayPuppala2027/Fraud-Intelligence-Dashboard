@@ -36,8 +36,10 @@ This project was developed to explore key fraud indicators, monitor fraud trends
 
 ## Dashboard Screenshots
 
+**Executive Overview**
 ![Executive Overview](screenshots/Executive-Overview-Dashboard.png)
 
+**Risk Analysis**
 ![Risk Analysis](screenshots/Risk-Analysis-Dashboard.png)
 
 
