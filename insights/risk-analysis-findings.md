@@ -11,7 +11,7 @@ Low device trust scores appear to be strongly associated with fraud risk.
 Introduce additional monitoring and verification checks for transactions originating from lower-trust devices.
 
 ## Fraud Occurs Across Multiple Merchant Categories
-Fraud cases were observed across all merchant categories.
+Fraud was identified across all merchant categories analysed.
 
 ## Fraud Cases by Merchant Category
 ### Category	Fraud Cases
@@ -22,10 +22,10 @@ Fraud cases were observed across all merchant categories.
 - Electronics 	24
 
 ## Business Impact
-Grocery and Food categories account for the highest number of detected fraud cases.
+Grocery and Food categories account for the highest number of fraud cases in the dataset.
 
 ## Recommendation
-Increase monitoring of high-volume categories to identify suspicious activity sooner.
+Focus fraud monitoring efforts on higher-risk merchant categories and investigate transaction patterns associated with repeated fraud activity.
 
 ## Foreign Transactions Show Elevated Fraud Activity
 Foreign transactions recorded 82 fraud cases compared with 69 domestic fraud cases.
