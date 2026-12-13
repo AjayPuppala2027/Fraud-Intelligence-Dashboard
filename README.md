@@ -36,9 +36,6 @@ This project was developed to explore key fraud indicators, monitor fraud trends
 
 ## Dashboard Screenshots
 
-Executive-Overview-Dashboard.png
-
-Risk-Analysis-Dashboard.png.png
 
 
 ## Key Metrics
