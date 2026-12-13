@@ -2,28 +2,25 @@
 
 ## Project Overview
 
-This project demonstrates how SQL and Power BI can be used to analyse transaction data, identify fraud trends, monitor risk indicators, and support investigation teams through data-driven insights.
+This project analyses 10,000 credit card transactions using SQL, Excel, and Power BI to identify fraud patterns, evaluate risk indicators, and support data-driven fraud monitoring.
 
-The dashboard is designed for analysts, operational teams, and business stakeholders who need visibility into transaction activity and potential fraud risks.
+The objective was to understand how transaction behaviour, merchant categories, device trust scores, and transaction characteristics influence fraud activity and to present those findings through an interactive dashboard designed for business stakeholders.
 
 ## Business Problem
 
-Organisations process thousands of transactions every day. Detecting suspicious activity quickly is critical to reducing financial losses and improving customer protection.
+Financial institutions process thousands of transactions every day, making it challenging to identify fraudulent activity quickly and efficiently.
 
-The goal of this project is to provide a clear view of fraud patterns, high-risk transactions, and investigation outcomes through an interactive dashboard.
+This project was developed to explore key fraud indicators, monitor fraud trends, and provide actionable insights that could support fraud prevention and risk management activities.
 
 
 ## Project Objectives
 
-- Identify fraud trends and patterns
-
-- Monitor fraud rates across transaction types
-
-- Analyse high-risk activities
-
-- Track investigation outcomes
-
-- Support business decision-making through reporting and visualisation
+- Analyse fraud patterns and transaction behaviour
+- Identify potential fraud risk indicators
+- Monitor fraud activity across merchant categories
+- Compare fraud activity across domestic and foreign transactions
+- Evaluate the relationship between device trust scores and fraud
+- Present findings through an interactive Power BI dashboard
 
 
 ## Tools Used
@@ -36,57 +33,63 @@ The goal of this project is to provide a clear view of fraud patterns, high-risk
 
 - Power Query
 
-- Data Modelling
+
+## Dashboard Screenshots
+
+Executive-Overview-Dashboard.png
+
+Risk-Analysis-Dashboard.png.png
 
 
 ## Key Metrics
 
-- Total Transactions
+- Total Transactions: 10,000
 
-- Fraud Cases
+- Fraud Cases: 151
 
-- Fraud Rate
+- Fraud Rate: 1.51%
 
-- Fraud Loss Amount
+- Average Transaction Amount: £175.95
 
-- Investigations Completed
-
-- High-Risk Transactions
-
-- Fraud Trends Over Time
+- Estimated Fraud Loss: £32.64K
 
 
+## Key Findings
 
-## Dashboard Features
+### Device Trust Score
+
+Fraudulent transactions recorded an average device trust score of 37.87 compared with 62.17 for legitimate transactions.
+
+Lower device trust scores were consistently associated with a higher level of fraud risk.
+
+### Foreign Transactions
+
+Foreign transactions accounted for 82 fraud cases compared with 69 domestic fraud cases.
+
+This suggests that cross-border activity may require additional monitoring and verification controls.
+
+### Merchant Category Risk
+
+Grocery and Food merchant categories recorded the highest number of fraud cases within the dataset.
+
+These categories may benefit from targeted transaction monitoring and risk assessment processes.
+
+### Fraud Rate
+
+Out of 10,000 transactions analysed, 151 transactions were flagged as fraudulent, resulting in a fraud rate of 1.51%.
 
 
-### Executive Overview
+## Recommendations
 
-- Total Transactions
+- Introduce enhanced monitoring for lower-trust devices.
 
-- Fraud Cases
+- Apply additional verification controls for foreign transactions.
 
-- Fraud Rate
+- Increase monitoring across higher-risk merchant categories.
 
-- Fraud Loss Value
+- Continue tracking fraud indicators through KPI reporting and dashboarding.
 
-
-### Risk Monitoring
-
-- Fraud by Region
-
-- Fraud by Transaction Type
-
-- Fraud Trends
-
-
-### Investigation Analysis
-
-- Cases Opened
-
-- Cases Closed
-
-- Resolution Status
+- Review transaction activity regularly to identify emerging fraud trends.
 
 
 ## Skills Demonstrated
@@ -95,22 +98,40 @@ The goal of this project is to provide a clear view of fraud patterns, high-risk
 
 - SQL Querying
 
-- Data Cleaning
-
-- Data Visualisation
-
-- Dashboard Development
+- Power BI
 
 - Business Intelligence
 
 - KPI Reporting
 
+- Dashboard Development
+
+- Data Visualisation
+
 - Fraud Analytics
 
 - Risk Analysis
 
+- Business Recommendations
+
+- Stakeholder Reporting
+
+
+## Dataset Source
+
+### Dataset: 
+Credit Card Fraud Detection Dataset
+
+### Source: 
+Kaggle
+
+### License:
+Apache 2.0
+
+### Note: 
+This dataset is synthetically generated and intended for educational, analytical, and portfolio purposes.
+
+
 ## Project Status
 
-🚧 In Progress
-
-Dataset, SQL analysis, dashboard design, and insights will be added as the project develops.
+✅ Completed
