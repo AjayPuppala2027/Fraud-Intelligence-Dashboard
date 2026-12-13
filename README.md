@@ -137,3 +137,10 @@ This dataset is synthetically generated and intended for educational, analytical
 ## Project Status
 
 ✅ Completed
+
+
+## Business Value
+
+This project demonstrates how SQL, Excel, and Power BI can be used to analyse transaction data, identify fraud risk indicators, and support fraud monitoring through business intelligence reporting.
+
+The analysis highlights the importance of device trust scores, transaction location, and merchant category behaviour in understanding fraud patterns and supporting data-driven decision-making.
